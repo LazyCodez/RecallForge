@@ -10,13 +10,27 @@ RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. 
 
 ## Features
 
+### Dashboard and progress
+- At-a-glance stats for total flashcards, cards due, cards reviewed, and learning progress
+- Weekly study activity chart showing your review sessions
+- "Up next" panel that highlights the deck with cards ready to review
+- Search and filter decks by deck name or subject
+- See the next scheduled review date for each deck and individual card
+
+### Create and organise
 - Create, rename, and delete decks
+- Give each deck a subject and choose an emoji
 - Add and edit individual flashcards
 - Bulk import using `question | answer`
+
+### Study and test yourself
 - Flip-card study mode with keyboard shortcuts
 - Spaced repetition with Again, Hard, Good, and Easy ratings
 - Review cards when they are due
-- Multiple-choice quiz mode with shuffled questions and answers
+- Multiple-choice quiz mode with your own custom wrong-answer options
+- Shuffled questions and answer choices
+
+### Export and print
 - Export individual decks or back up your full library as JSON
 - Import saved JSON decks and continue editing
 - Print A4 flashcards, arranged for double-sided printing
