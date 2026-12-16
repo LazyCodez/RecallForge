@@ -13,6 +13,7 @@ RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. 
 ### Dashboard and progress
 - At-a-glance stats for total flashcards, cards due, cards reviewed, and learning progress
 - Weekly study activity chart showing your review sessions
+- Current study streak based on the days you review
 - "Up next" panel that highlights the deck with cards ready to review
 - Search and filter decks by deck name or subject
 - See the next scheduled review date for each deck and individual card
@@ -27,6 +28,7 @@ RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. 
 - Flip-card study mode with keyboard shortcuts
 - Spaced repetition with Again, Hard, Good, and Easy ratings
 - Adaptive review intervals that adjust to each card's ratings
+- See session accuracy and how many cards you remembered or need to revisit
 - Review cards when they are due
 - Multiple-choice quiz mode with your own custom wrong-answer options
 - Shuffled questions and answer choices
