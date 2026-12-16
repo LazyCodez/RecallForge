@@ -74,6 +74,110 @@
 @media(max-width:950px){.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-grid{grid-template-columns:1fr}.welcome-art{margin-right:0}}
 @media(max-width:600px){.main{padding:23px 15px 55px}.welcome{padding:24px 21px;min-height:0}.welcome-art{display:none}.welcome-hint{display:none}.dashboard-stats{gap:8px}.stat{padding:13px;min-height:105px}.stat strong{font-size:25px}.dashboard-grid .panel{padding:16px}.activity-chart{gap:7px}.topbar h1{font-size:27px}}
 
+
+/* Mobile redesign: compact header, scrollable deck tabs and touch-friendly layouts */
+@media(max-width:600px){
+  body{background:radial-gradient(ellipse at 50% -18%,#30244f 0,transparent 42%),var(--bg)}
+  .app{display:block;min-height:100vh}
+  .sidebar{
+    position:relative;z-index:5;
+    display:grid;grid-template-columns:minmax(0,1fr) auto;
+    grid-template-rows:auto auto;align-items:center;gap:12px 10px;
+    padding:13px 15px 11px;
+    border:0;border-bottom:1px solid #302b45;
+    background:#11111df2;
+    overflow:visible;
+  }
+  .brand{grid-column:1;grid-row:1;gap:9px;padding:0;min-width:0}
+  .brand strong{font-size:16px;letter-spacing:-.4px}
+  .brand small{display:block;font-size:8px;letter-spacing:1px}
+  .logo{width:35px;height:35px;border-radius:11px;font-size:18px;flex:0 0 auto}
+  .sidebar>div:nth-child(2){grid-column:1/-1;grid-row:2;min-width:0}
+  .sidebar .side-label{display:none}
+  .deck-list{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding:1px 0 3px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .deck-list::-webkit-scrollbar{display:none}
+  .deck-item{flex:0 0 auto;white-space:nowrap;padding:8px 12px;border:1px solid #302d45;border-radius:999px;background:#191827;font-size:12px;gap:7px}
+  .deck-item.active{background:#30264d;border-color:#7961c4;box-shadow:inset 0 0 0 1px #8e75dc33}
+  .deck-count{font-size:10px}
+  .side-actions{grid-column:2;grid-row:1;display:flex;align-items:center;justify-content:flex-end;gap:6px;margin:0;min-width:0}
+  .side-actions .btn{white-space:nowrap;padding:8px 10px;font-size:11px;border-radius:10px}
+  .side-actions #newDeckBtn{font-size:0;padding:8px 11px}
+  .side-actions #newDeckBtn::after{content:"+ Deck";font-size:11px}
+  .side-actions #accountBtn{font-size:0;padding:8px 10px}
+  .side-actions #accountBtn::after{content:"☁ Account";font-size:11px}
+  .side-actions #manualSyncBtn{font-size:0;padding:8px 10px}
+  .side-actions #manualSyncBtn::after{content:"↻";font-size:15px}
+  #accountStatus{display:none}
+  .side-bottom{display:none}
+  .main{padding:20px 14px 42px;max-width:none}
+  .topbar{display:flex;align-items:flex-start;flex-direction:column;gap:13px;margin-bottom:19px}
+  .topbar h1{font-size:27px;line-height:1.15;margin-top:5px}
+  .top-actions{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}
+  .top-actions .btn{width:100%;min-height:42px;padding:9px 10px;font-size:12px}
+  #restoreImportBackupBtn{grid-column:1/-1}
+  .welcome{padding:22px 19px;border-radius:18px;margin-bottom:13px}
+  .welcome h2{font-size:25px;line-height:1.13}
+  .welcome p{font-size:12px;line-height:1.55}
+  .welcome-kicker{font-size:9px;margin-bottom:10px}
+  .welcome-actions{margin-top:15px}
+  .welcome-actions .btn{width:100%;min-height:44px}
+  .dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+  .stat{min-width:0;padding:13px 12px;min-height:98px;border-radius:13px}
+  .stat span{font-size:10px}
+  .stat strong{font-size:24px;margin-top:6px}
+  .stat small{font-size:10px;line-height:1.35}
+  .dashboard-grid{grid-template-columns:1fr;gap:10px}
+  .dashboard-grid .panel{padding:15px;border-radius:14px}
+  .section-head{align-items:flex-start;gap:8px;margin:20px 0 11px}
+  .section-head h2{font-size:15px}
+  .section-head p{font-size:11px}
+  .activity-metrics{display:grid;gap:4px;text-align:right}
+  .activity-total{font-size:10px}
+  .activity-chart{gap:5px;padding-top:10px}
+  .deck-section-head{margin-top:23px}
+  .field{margin-bottom:11px}
+  .search{min-height:43px;font-size:13px}
+  .card-grid{grid-template-columns:1fr;gap:9px}
+  .deck-card{min-height:0;padding:15px;border-radius:14px}
+  .deck-card h3{font-size:14px;margin-top:10px}
+  .deck-card-bottom{padding-top:13px}
+  .editor-layout{grid-template-columns:1fr;gap:10px}
+  .editor-layout>.panel{padding:14px;border-radius:14px}
+  .toolbar{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:7px;margin:12px -14px 14px;padding:0 14px 5px;scrollbar-width:none}
+  .toolbar::-webkit-scrollbar{display:none}
+  .toolbar .btn{flex:0 0 auto;white-space:nowrap;min-height:40px;padding:9px 12px;font-size:11px}
+  .card-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:13px 0}
+  .card-row>div:nth-child(1),.card-row>div:nth-child(2),.card-row .wrong-field,.card-row .review-date{grid-column:1/-1}
+  .card-row .icon-btn{grid-column:2;grid-row:1;align-self:start}
+  .card-row textarea{min-height:72px;font-size:13px}
+  .study-wrap{margin:12px auto;max-width:100%}
+  .study-meta{font-size:11px}
+  .flashcard{min-height: min(54vh,390px);padding:24px 18px;border-radius:18px}
+  .flashcard .face-text{font-size:clamp(21px,6vw,29px);line-height:1.3}
+  .study-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .study-controls .btn{min-height:43px}
+  .rating-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .rating-controls .btn{min-height:43px}
+  .quiz-option{padding:14px;font-size:13px}
+  .panel{padding:15px}
+  .modal{padding:18px;border-radius:16px}
+  .modal-actions{display:grid;grid-template-columns:1fr 1fr}
+  .modal-actions .btn{min-height:42px}
+}
+@media(max-width:380px){
+  .sidebar{padding-left:11px;padding-right:11px;gap:10px 6px}
+  .brand strong{font-size:14px}
+  .brand small{font-size:7px}
+  .logo{width:31px;height:31px}
+  .side-actions{gap:4px}
+  .side-actions .btn{padding:7px 8px}
+  .main{padding-left:11px;padding-right:11px}
+  .welcome{padding:19px 16px}
+  .welcome h2{font-size:23px}
+  .stat{padding:11px 10px}
+  .stat strong{font-size:22px}
+}
+
 </style>
 </head>
 <body>
