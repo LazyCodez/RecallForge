@@ -33,6 +33,7 @@ RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. 
 ### Export and print
 - Export individual decks or back up your full library as JSON
 - Import saved JSON decks and continue editing
+- Save a one-step safety copy before importing JSON decks, with an option to restore it
 - Print A4 flashcards, arranged for double-sided printing
 - Responsive layout for desktop and mobile
 
@@ -40,7 +41,7 @@ RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. 
 
 Visit **https://lazycodez.github.io/RecallForge/** once GitHub Pages has finished deploying.
 
-Your decks are saved in your browser's local storage. They are not uploaded to a server. Use **Backup library** regularly to move your cards to another computer or browser.
+Your decks are saved in your browser's local storage. They are not uploaded to a server. Use **Backup library** regularly to move your cards to another computer or browser. Before importing JSON decks, RecallForge saves the current library in this browser as a one-step restore point. Select **Restore pre-import backup** to swap back; each new JSON import replaces that restore point.
 
 ## Publish with GitHub Pages
 
