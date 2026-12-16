@@ -3,7 +3,7 @@
 **Forge your knowledge. Remember more.**
 
 <p align="center">
-  <img src="assets/recallforge-preview.jpg" alt="RecallForge dashboard preview" width="100%">
+  <img src="assets/Screenshot 2026-12-16 160832.png" alt="RecallForge dashboard preview" width="100%">
 </p>
 
 RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. Build revision decks, practise with spaced repetition, test yourself with quizzes, and print double-sided cards.
