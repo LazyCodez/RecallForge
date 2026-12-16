@@ -26,6 +26,7 @@ RecallForge is a sleek, dark-mode flashcard platform that runs in your browser. 
 ### Study and test yourself
 - Flip-card study mode with keyboard shortcuts
 - Spaced repetition with Again, Hard, Good, and Easy ratings
+- Adaptive review intervals that adjust to each card's ratings
 - Review cards when they are due
 - Multiple-choice quiz mode with your own custom wrong-answer options
 - Shuffled questions and answer choices
